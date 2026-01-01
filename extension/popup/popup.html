@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Resonance Graph</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <!-- Header -->
+    <header class="header">
+      <h1 class="title">Resonance</h1>
+      <div class="status-indicator" id="statusIndicator">
+        <span class="status-dot"></span>
+        <span class="status-text">Connecting...</span>
+      </div>
+    </header>
+
+    <!-- Current Page Section -->
+    <section class="section current-page" id="currentPageSection">
+      <h2 class="section-title">Current Page</h2>
+      <div class="page-info" id="pageInfo">
+        <p class="page-title" id="pageTitle">Loading...</p>
+        <div class="tags-container" id="currentTags"></div>
+      </div>
+      <button class="btn btn-primary" id="syncNowBtn">Sync Now</button>
+    </section>
+
+    <!-- Resonating Users Section -->
+    <section class="section matches" id="matchesSection">
+      <h2 class="section-title">
+        Resonating Minds
+        <span class="match-count" id="matchCount">0</span>
+      </h2>
+      <div class="matches-list" id="matchesList">
+        <p class="empty-state">No resonance detected yet. Keep exploring!</p>
+      </div>
+    </section>
+
+    <!-- Recent Activity Section -->
+    <section class="section history">
+      <h2 class="section-title">Recent Activity</h2>
+      <div class="history-list" id="historyList">
+        <p class="empty-state">No activity recorded yet.</p>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <span class="user-id" id="userId">ID: ---</span>
+      <a href="#" id="optionsLink" class="options-link">Settings</a>
+    </footer>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>

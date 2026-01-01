@@ -1,0 +1,25 @@
+Extension Icons Placeholder
+
+The extension requires PNG icons at the following sizes:
+- icon16.png (16x16 pixels)
+- icon48.png (48x48 pixels)
+- icon128.png (128x128 pixels)
+
+You can generate these icons using any image editor or online tool.
+
+Suggested design:
+- A simple circular graph/network icon
+- Use a gradient from #6366f1 (indigo) to #a855f7 (purple)
+- Keep it simple for visibility at small sizes
+
+Quick generation options:
+
+1. Use an online icon generator like:
+   - https://favicon.io/
+   - https://realfavicongenerator.net/
+
+2. Use the Python script in scripts/generate_icons.py
+
+3. Use any design tool (Figma, Sketch, etc.)
+
+For now, you can use any placeholder PNG files to test the extension.
