@@ -2,7 +2,7 @@
   "manifest_version": 3,
   "name": "Resonance Graph",
   "version": "0.1.0",
-  "description": "Find intellectual resonance - connect with people exploring similar ideas in real-time",
+  "description": "The AI Social Graph - connect with people exploring similar ideas using AI-powered semantic matching",
 
   "permissions": [
     "storage",

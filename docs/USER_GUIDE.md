@@ -1,5 +1,7 @@
 # Resonance Graph - User Guide
 
+**Resonance Graph: The AI Social Graph for Intellectual Connection**
+
 > **Find Your Intellectual Tribe** - Connect with people who are exploring the same ideas as you, in real-time.
 
 ---
@@ -21,6 +23,8 @@
 
 ## 1. What is Resonance Graph?
 
+Resonance Graph is an **AI Social Graph** - a new type of social network that uses artificial intelligence to automatically connect people based on their intellectual interests, rather than explicit friend requests.
+
 ### The Problem
 
 Have you ever wished you could find others who share your intellectual interests? Traditional social media connects you based on who you know, not what you're curious about. You might have hundreds of "friends" but no one to discuss that fascinating article you just read.
@@ -28,6 +32,11 @@ Have you ever wished you could find others who share your intellectual interests
 ### The Solution
 
 Resonance Graph creates connections based on **intellectual resonance** - the overlap in what you're reading, learning, and exploring online. When you spend time reading an article about quantum computing, Resonance Graph finds others who are also diving into quantum computing right now.
+
+As an AI Social Graph, it uses:
+- **AI (LLMs)** to understand the content you read
+- **Vector embeddings** to find semantically similar interests
+- **Real-time matching** to connect you with others exploring the same ideas
 
 ### Key Concepts
 

@@ -1,6 +1,8 @@
 # Known Limitations
 
-This document describes the current limitations of the Resonance Graph application. Understanding these limitations will help you use the system effectively and avoid common pitfalls.
+**Resonance Graph: The AI Social Graph for Intellectual Connection**
+
+This document describes the current limitations of Resonance Graph - an AI Social Graph that uses artificial intelligence to connect people based on intellectual interests. Understanding these limitations will help you use the system effectively and avoid common pitfalls.
 
 ---
 

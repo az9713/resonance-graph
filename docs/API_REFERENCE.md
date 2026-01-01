@@ -1,5 +1,7 @@
 # Resonance Graph - API Reference
 
+**Resonance Graph: The AI Social Graph for Intellectual Connection**
+
 > Complete documentation of all API endpoints, request/response formats, and error codes.
 
 ---
@@ -19,7 +21,7 @@
 
 ## 1. Overview
 
-The Resonance Graph API is a REST API that processes content, generates semantic embeddings, and finds users with similar intellectual interests.
+The Resonance Graph API is the backend for an **AI Social Graph** - a REST API that processes content, generates semantic embeddings, and finds users with similar intellectual interests using artificial intelligence.
 
 ### Key Concepts
 

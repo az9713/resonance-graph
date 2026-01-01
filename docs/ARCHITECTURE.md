@@ -1,5 +1,7 @@
 # Resonance Graph - System Architecture
 
+**Resonance Graph: The AI Social Graph for Intellectual Connection**
+
 > A comprehensive technical overview of the system architecture for developers and architects.
 
 ---
@@ -997,7 +999,9 @@ CONSEQUENCES:
 
 ## Architecture Summary
 
-The Resonance Graph system is built with:
+Resonance Graph is an **AI Social Graph** - a system that uses artificial intelligence to connect people based on intellectual resonance.
+
+The system is built with:
 
 1. **Modular Backend**: FastAPI with pluggable providers and dependency injection
 2. **Browser Integration**: Chrome Extension with service worker architecture

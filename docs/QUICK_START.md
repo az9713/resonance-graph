@@ -1,6 +1,8 @@
 # Quick Start Guide
 
-Get Resonance Graph running and test it in under 10 minutes.
+**Resonance Graph: The AI Social Graph for Intellectual Connection**
+
+Get Resonance Graph - an AI Social Graph that connects people based on intellectual interests - running and test it in under 10 minutes.
 
 ---
 

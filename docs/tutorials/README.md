@@ -1,6 +1,8 @@
 # Technology Tutorials
 
-This directory contains step-by-step tutorials for developers new to the technologies used in Resonance Graph.
+**Resonance Graph: The AI Social Graph for Intellectual Connection**
+
+This directory contains step-by-step tutorials for developers new to the technologies used in Resonance Graph - an AI Social Graph that uses artificial intelligence to connect people based on intellectual interests.
 
 **Target Audience**: Developers with C/C++/Java experience who are new to:
 - Modern Python web development

@@ -2,7 +2,9 @@
 
 ## Project Overview
 
-Resonance Graph is a semantic social matching system that connects people based on intellectual resonance - matching users who consume similar content in real-time. It consists of:
+**Resonance Graph: The AI Social Graph for Intellectual Connection**
+
+Resonance Graph is an **AI Social Graph** - a system that uses artificial intelligence (LLMs and vector embeddings) to connect people based on intellectual resonance, matching users who consume similar content in real-time. It consists of:
 
 1. **FastAPI Backend** (`backend/`) - Python REST API with LLM integration
 2. **Chrome Extension** (`extension/`) - Manifest V3 browser extension

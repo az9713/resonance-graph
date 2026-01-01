@@ -1,21 +1,63 @@
 # Understanding the Resonance Graph
 
+**Resonance Graph: The AI Social Graph for Intellectual Connection**
+
 This document explains what the "Resonance Graph" actually is, how it's constructed, how it's used, and how it relates to the graph data structures you learned in computer science.
 
 ---
 
 ## Table of Contents
 
-1. [The Name: Graph or Not a Graph?](#the-name-graph-or-not-a-graph)
-2. [Traditional Graphs in Computer Science](#traditional-graphs-in-computer-science)
-3. [What the Resonance Graph Actually Is](#what-the-resonance-graph-actually-is)
-4. [How the Resonance Graph is Constructed](#how-the-resonance-graph-is-constructed)
-5. [How the Resonance Graph is Used](#how-the-resonance-graph-is-used)
-6. [The Implicit Graph Structure](#the-implicit-graph-structure)
-7. [Why We Call It a "Graph"](#why-we-call-it-a-graph)
-8. [Comparison: Traditional Graph vs Resonance Graph](#comparison-traditional-graph-vs-resonance-graph)
-9. [Future Evolution: Explicit Graph](#future-evolution-explicit-graph)
-10. [Summary](#summary)
+1. [What is an AI Social Graph?](#what-is-an-ai-social-graph)
+2. [The Name: Graph or Not a Graph?](#the-name-graph-or-not-a-graph)
+3. [Traditional Graphs in Computer Science](#traditional-graphs-in-computer-science)
+4. [What the Resonance Graph Actually Is](#what-the-resonance-graph-actually-is)
+5. [How the Resonance Graph is Constructed](#how-the-resonance-graph-is-constructed)
+6. [How the Resonance Graph is Used](#how-the-resonance-graph-is-used)
+7. [The Implicit Graph Structure](#the-implicit-graph-structure)
+8. [Why We Call It a "Graph"](#why-we-call-it-a-graph)
+9. [Comparison: Traditional Graph vs Resonance Graph](#comparison-traditional-graph-vs-resonance-graph)
+10. [Future Evolution: Explicit Graph](#future-evolution-explicit-graph)
+11. [Summary](#summary)
+
+---
+
+## What is an AI Social Graph?
+
+An **AI Social Graph** is a new type of social network that uses artificial intelligence to connect people based on their interests, thoughts, and intellectual pursuits - rather than explicit friend requests or follows.
+
+### Traditional Social Graphs
+
+Traditional social networks (Facebook, LinkedIn, Twitter) build explicit graphs:
+- You **manually** add friends or follow people
+- Connections are **declared**, not discovered
+- The graph is **static** until you take action
+
+### AI Social Graphs
+
+An AI Social Graph is fundamentally different:
+- Connections are **automatically discovered** by AI
+- Based on **what you read, think about, and engage with**
+- The graph is **dynamic** and updates in real-time
+- Uses **semantic understanding**, not just keywords
+
+### The Three Pillars of an AI Social Graph
+
+| Pillar | Description | Technology |
+|--------|-------------|------------|
+| **AI-Powered** | Uses machine learning to understand content | LLMs for summarization, embeddings for similarity |
+| **Social** | Connects people with similar interests | Matching users who consume related content |
+| **Graph** | Network of relationships | Implicit edges computed via vector similarity |
+
+### Why "AI Social Graph"?
+
+The term captures what makes Resonance Graph unique:
+
+1. **AI**: Not rule-based or keyword matching - uses modern AI (LLMs, embeddings)
+2. **Social**: About connecting humans, not just organizing data
+3. **Graph**: A network of relationships, even if implemented differently than CS textbooks
+
+Resonance Graph is an implementation of this concept - using AI to build a social graph based on intellectual resonance.
 
 ---
 

@@ -1,10 +1,12 @@
 # Resonance Graph
 
-A semantic social graph that connects people based on intellectual resonance - matching users who consume similar content in real-time.
+**The AI Social Graph for Intellectual Connection**
+
+Resonance Graph is an AI Social Graph that connects people based on intellectual resonance - using artificial intelligence to match users who consume similar content in real-time.
 
 ## Overview
 
-Resonance Graph is a Chrome extension + FastAPI backend system that:
+Resonance Graph is an **AI Social Graph** - a Chrome extension + FastAPI backend system that uses AI (LLMs and vector embeddings) to:
 
 1. **Passively tracks** what content you consume (with dwell-time thresholds)
 2. **Summarizes** content using LLM providers (OpenAI, Anthropic, Gemini, or Ollama)

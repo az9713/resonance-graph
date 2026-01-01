@@ -1,6 +1,10 @@
 # Resonance Graph - Complete Developer Guide
 
+**Resonance Graph: The AI Social Graph for Intellectual Connection**
+
 > **Target Audience**: Developers with C/C++/Java experience who are new to Python web development, browser extensions, and AI/LLM applications.
+
+Resonance Graph is an **AI Social Graph** - a system that uses artificial intelligence (LLMs and vector embeddings) to connect people based on their intellectual interests and content consumption patterns.
 
 ---
 

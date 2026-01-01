@@ -1,6 +1,8 @@
 # Troubleshooting Guide
 
-This guide helps you diagnose and fix common issues with the Resonance Graph application.
+**Resonance Graph: The AI Social Graph for Intellectual Connection**
+
+This guide helps you diagnose and fix common issues with the Resonance Graph AI Social Graph application.
 
 ---
 

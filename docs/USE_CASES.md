@@ -1,6 +1,8 @@
 # Resonance Graph - Use Cases & Tutorials
 
-> 12 hands-on use cases to help you understand and explore the Resonance Graph system.
+**Resonance Graph: The AI Social Graph for Intellectual Connection**
+
+> 12 hands-on use cases to help you understand and explore the Resonance Graph AI Social Graph system.
 
 ---
 
